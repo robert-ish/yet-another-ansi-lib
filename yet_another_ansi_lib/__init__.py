@@ -300,4 +300,6 @@ class ansi:
             sys.stdout.write('\033[0m')
             sys.stdout.flush()
 
+ansi = ansi()
+
 __all__ = ['ansi']
